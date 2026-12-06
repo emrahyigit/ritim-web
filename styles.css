@@ -90,7 +90,7 @@ p{margin:0}
 .feat h2{margin-bottom:18px}
 .feat ul{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:12px}
 .feat li{display:flex;gap:12px;align-items:flex-start}
-.feat li::before,.plan li::before{content:"";flex:none;width:22px;height:22px;margin-top:1px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Ccircle cx='11' cy='11' r='11' fill='%2316a34a'/%3E%3Cpath d='M6.5 11.4l3 3 6-6.4' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.feat li::before,.plan li::before{content:"";flex:none;width:14px;height:14px;margin-top:5px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Crect x='0.5' y='4.5' width='3' height='5' rx='1.5'/%3E%3Crect x='5.5' y='1.5' width='3' height='11' rx='1.5'/%3E%3Crect x='10.5' y='3.5' width='3' height='7' rx='1.5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Crect x='0.5' y='4.5' width='3' height='5' rx='1.5'/%3E%3Crect x='5.5' y='1.5' width='3' height='11' rx='1.5'/%3E%3Crect x='10.5' y='3.5' width='3' height='7' rx='1.5'/%3E%3C/svg%3E") center/contain no-repeat}
 @media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}.feat.flip .pic{order:0}}
 
 /* pro */
