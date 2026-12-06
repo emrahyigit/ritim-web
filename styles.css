@@ -100,6 +100,10 @@ p{margin:0}
 .plan{border:1px solid rgba(255,255,255,.14);border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:14px}
 .plan.pro{background:#fff;color:#111;position:relative;overflow:hidden}
 .plan.pro::after{content:"";position:absolute;right:28px;top:-20px;bottom:-20px;width:22px;border-radius:99px;background:var(--paint)}
+.plan-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.price{font-size:15px;opacity:.75;white-space:nowrap}
+.price b{font:600 22px/1 var(--serif);letter-spacing:-.01em;opacity:1}
+.plan.pro .plan-head{padding-right:40px}
 .plan .num{font:600 clamp(56px,7vw,84px)/1 var(--serif);letter-spacing:-.03em}
 .plan .num small{font:500 18px var(--sans);letter-spacing:0;margin-left:8px;opacity:.7}
 .plan ul{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:10px;max-width:32em}
