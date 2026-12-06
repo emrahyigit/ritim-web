@@ -90,7 +90,7 @@ p{margin:0}
 .feat h2{margin-bottom:18px}
 .feat ul{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:12px}
 .feat li{display:flex;gap:12px;align-items:flex-start}
-.feat li::before{content:"";flex:none;width:8px;height:22px;border-radius:9px;background:var(--paint);margin-top:2px}
+.feat li::before,.plan li::before{content:"";flex:none;width:22px;height:22px;margin-top:1px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Ccircle cx='11' cy='11' r='11' fill='%2316a34a'/%3E%3Cpath d='M6.5 11.4l3 3 6-6.4' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
 @media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}.feat.flip .pic{order:0}}
 
 /* pro */
@@ -102,7 +102,8 @@ p{margin:0}
 .plan.pro::after{content:"";position:absolute;right:28px;top:-20px;bottom:-20px;width:22px;border-radius:99px;background:var(--paint)}
 .plan .num{font:600 clamp(56px,7vw,84px)/1 var(--serif);letter-spacing:-.03em}
 .plan .num small{font:500 18px var(--sans);letter-spacing:0;margin-left:8px;opacity:.7}
-.plan ul{margin:6px 0 0;padding-left:20px;display:grid;gap:6px;max-width:32em}
+.plan ul{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:10px;max-width:32em}
+.plan li{display:flex;gap:12px;align-items:flex-start}
 @media(max-width:700px){.plans{grid-template-columns:minmax(0,1fr)}}
 
 /* trust */
